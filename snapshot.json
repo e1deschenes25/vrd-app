@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:00:08.154Z",
+  "generatedAt": "2026-12-08T16:00:09.703Z",
   "issues": [
     {
       "key": "VR-137",
@@ -10675,6 +10675,12 @@
           "created": "2026-12-02T16:46:04.576-0500",
           "public": true,
           "text": "CC-2026-004 Initiation et Plan d'action approuvés"
+        },
+        {
+          "author": "Yamilka Gonzalez",
+          "created": "2026-12-08T10:53:46.314-0500",
+          "public": true,
+          "text": "Bonjour Éric, \nVoici l’avancement du CC-2026-004 (STP, voir tableau Exécution). \nMerci"
         }
       ],
       "parent_key": null,
