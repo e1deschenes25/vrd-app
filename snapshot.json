@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:00:03.144Z",
+  "generatedAt": "2026-12-23T17:47:42.579Z",
   "issues": [
     {
       "key": "VR-137",
@@ -11218,6 +11218,43 @@
       "phase_pipeline": null,
       "quadrant": null,
       "unite_affaires": [],
+      "_anomalieDivision": false
+    },
+    {
+      "key": "VR-470",
+      "division": "Alimentaires",
+      "summary": "Mise à jour : Exigences et lignes directrices du CCN – Vérification et validation des méthodes dans les laboratoires d’essais et médicaux ",
+      "status": "À trier",
+      "priority": "Medium",
+      "type": "VR - Avis",
+      "subtask": false,
+      "criticite": "Faible",
+      "mois_vigie": "Novembre 2026",
+      "date_vigueur": null,
+      "duedate": null,
+      "created": "2026-12-22T23:24:36.596-0500",
+      "assignee": null,
+      "responsable_action": null,
+      "date_cible_resolution": null,
+      "date_completion_reelle": null,
+      "description": "La version 2026 renforce principalement les exigences relatives à la justification et à la traçabilité des décisions prises dans le cadre de la vérification et de la validation des méthodes.\nPlusieurs principes figuraient déjà dans la version 2021 ou étaient couverts par la norme ISO/IEC 17025:2017. La majorité des modifications apportées en 2026, et qui s’appliquent aux laboratoires d’essai, consistent donc en des précisions, des clarifications et des interprétations plus détaillées des exigences existantes, plutôt qu'en l'introduction d'obligations entièrement nouvelles. \nPar ailleurs, la version 2026 élargit le champ d'application du document aux laboratoires médicaux, ce qui entraîne l'ajout de plusieurs exigences et références propres à ce secteur.\nJ’invite donc le personnel concerné à prendre connaissance des modifications apportées dans cette nouvelle version et à évaluer leurs incidences sur nos pratiques et notre documentation interne, notamment les procédures encadrant la vérification et la validation des méthodes, l’évaluation des incertitudes de mesure ainsi que tout autre document applicable. L’objectif est d’identifier les ajustements nécessaires afin d’assurer l’alignement de nos pratiques et de notre documentation avec les exigences actualisées du CCN.\nUn ticket TI a été ouvert à cet effet afin d’assurer le suivi des actions requises.\n\nSection 1 : Élargissement aux laboratoires médicaux et intégration de l'ISO 15189\n\nSection 2 : Ajout de la norme ISO 15189:2022 et mise à jour des intitulés des documents ELD du CCN (actualisation des références)\n\nSection 3 : Ajout de références informatives (ISO 16140, ISO/TS 20914, JCGM GUM-5, d’autres références propres au domaine médical)\n\n*Section 4 : Ajout des définitions d'examen, d'incertitude de mesure, de limite de décision clinique, de méthode normalisée (qui remplace l’expression « méthode normalisée publiée ») et de méthode modifiée. Révision et clarification de certaines définitions existantes.\nSection 5 :\n\n-Ajout de précisions concernant l'utilisation prévue des méthodes et la nécessité de déterminer et de documenter l'étendue de leur vérification\n-Intégration d'exigences propres aux laboratoires médicaux\nà Le laboratoire d’essai doit déterminer l'étendue de la vérification nécessaire pour démontrer que la méthode est adaptée à l'utilisation prévue, en tenant compte notamment : des matrices analysées, des plages de mesure et des limites de détection.\nSection 6 :\n\nLes principales modifications concernent :\nLa clarification de la notion de modification importante d'une méthode.\n\nL'ajout de précisions sur l'établissement préalable des critères d'acceptation.\n\nLa comparaison des performances lorsque plusieurs équipements sont utilisés.\n\nL'intégration d'exigences propres aux laboratoires médicaux.\n\nà Deux ajouts importants concernent directement les laboratoires d'essais :\n« Mise en place de critères d'acceptation avant le début des études de vérification. »\n\n« Confirmation des caractéristiques de performance de l'équipement à l'aide d'études de comparaisons lorsque plusieurs équipements sont utilisés. »\n\nConséquences pratiques :\nS'assurer que les critères d'acceptation sont définis dans les protocoles avant la réalisation des études de vérification.\n\nExaminer les pratiques de comparaison des équipements lorsqu'une même méthode est réalisée sur plusieurs appareils.\n\nDocumenter la justification et l'étendue des comparaisons nécessaires selon les caractéristiques de performance concernées.\n\n \nSection 7 :\n\nCette section comporte plusieurs modifications et précisions importantes :\nSection 7.1 : Introduction explicite d'une approche fondée sur les risques pour déterminer l'étendue de la validation et mise à jour des exigences relatives aux trousses d'essai, notamment dans le tableau récapitulatif \n\nà « L'étendue de la validation doit être déterminée à l'aide d'une approche fondée sur les risques, en tenant compte de l'utilisation prévue, de l'incidence réglementaire, des risques décisionnels et des conséquences de résultats inexacts. » = Les plans de validation devraient inclure une justification documentée de l'étendue des études, proportionnelle aux risques associés à la méthode et à son utilisation prévue.\nSection 7.2 : Précision concernant la nécessité de justifier la sélection des caractéristiques de performance à évaluer.\n\nà « Les caractéristiques de performance indiquées à l'annexe A ne sont pas toutes requises pour chaque méthode d'essai. Le laboratoire doit justifier la sélection des caractéristiques en fonction de la catégorie de méthode, de l'utilisation prévue ainsi que des exigences réglementaires ou du client applicables. » = le laboratoire n'est pas nécessairement tenu d'évaluer l'ensemble des caractéristiques de performance figurant à l'annexe A. Il doit toutefois être en mesure de justifier les paramètres retenus\nSection 7.3 : Ajout de dispositions relatives à la validation préliminaire lorsque la comparaison avec une méthode existante n'est pas applicable.\n\nà Ajout d’un paragraphe concernant les situations où une validation comparative n'est pas applicable (ex. méthodes internes, méthodes normalisées utilisées en dehors de leur domaine d'application, méthodes considérablement modifiées, méthodes reposant sur des principes de détection différents). Dans ces situations, une validation préliminaire est requise afin d'établir les caractéristiques de performance, les limites opérationnelles et l'aptitude de la méthode à l'utilisation prévue.\n \nSection 7.4 : Ajout d'exigences propres aux systèmes de diagnostic in vitro et clarification des modalités d'évaluation de l'incertitude de mesure.\n\nà Distinction plus explicite entre la réutilisation d'estimations existantes et l'évaluation indépendante de l'incertitude. Deux situations sont désormais distinguées :\nVérification : les estimations d'incertitude provenant de méthodes publiées ou précédemment validées peuvent être adaptées si leur applicabilité est justifiée.\n\nValidation de méthodes non normalisées ou modifiées : le laboratoire doit procéder à une évaluation indépendante de l'incertitude de mesure.\n\n \nSection 8 :\n\nIntroduction de précisions concernant :\n-Les preuves de compétence et d'autorisation du personnel réalisant les vérifications et les validations : « Les preuves de la compétence du personnel pour la vérification et la validation des méthodes, les exigences minimales définies en matière de compétence pour l'exécution de ces activités et l'autorisation officielle du personnel. »\n-L’évaluation documentée des changements susceptibles d'avoir une incidence sur les performances des méthodes : « Le dossier doit inclure des évaluations documentées de l’incidence de tout changement apporté aux méthodes d’essai, à l’équipement, aux réactifs, aux logiciels ou aux compétences du personnel et indiquer quand une nouvelle vérification ou validation est requise ».\nAnnexe A :\n\n-Clarification des facteurs à considérer pour déterminer les caractéristiques de performance à évaluer.\n-Ajout de paramètres propres aux laboratoires médicaux.\nAnnexe B :\n\nAjout d'une précision explicite concernant la surveillance continue des performances des méthodes validées : « Les méthodes validées doivent faire l'objet d'une surveillance permanente de la performance par l'entremise de contrôles de la qualité, d'essais d'aptitude et d'examens périodiques pour veiller à leur aptitude à l'emploi continue dans des conditions d'exploitation normales. » (Exigence de la surveillance de la validité des résultats couvert déjà dans l'ISO/IEC 17025 à la section 7.7)",
+      "evaluation_impact": "Ajustements à apporter à la documentation relative à la vérification et la validation des méthodes et à l'évaluation de l’incertitude de mesure et d’autres documents applicables pour les laboratoires sous accréditation par le CCN (ISO/CEI 17025:2017)",
+      "comments": [
+        {
+          "author": "Lahcen El Badaoui",
+          "created": "2026-12-22T23:24:38.117-0500",
+          "public": true,
+          "text": ""
+        }
+      ],
+      "parent_key": null,
+      "parent_url": null,
+      "jira_url": "https://labenvironex.atlassian.net/browse/VR-470",
+      "phase_pipeline": null,
+      "quadrant": null,
+      "unite_affaires": [
+        "Op-Labo"
+      ],
       "_anomalieDivision": false
     }
   ]
